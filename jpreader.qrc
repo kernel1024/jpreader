@@ -3,7 +3,6 @@
         <file alias="globe16">img/globe_16.png</file>
         <file alias="globe32">img/globe_32.png</file>
         <file alias="globe48">img/globe_48.png</file>
-        <file alias="globe128">img/globe_128.png</file>
         <file alias="nepomuk">img/nepomuk.png</file>
     </qresource>
     <qresource prefix="/data">
